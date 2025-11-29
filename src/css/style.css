@@ -267,6 +267,111 @@ button {
   width: 100%;
 }
 
+/* Product carousel styles */
+.product-carousel {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.carousel-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-slides {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.carousel-slide {
+  display: none;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-slide.active {
+  display: block;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.carousel-btn {
+  position: absolute;
+  padding: 10px;
+  top: 50%;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  width: 50px;
+  height: 50px;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-btn:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.carousel-btn-prev {
+  left: 10px;
+}
+
+.carousel-btn-next {
+  right: 10px;
+}
+
+.carousel-thumbnails {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  padding: 0.5rem 0;
+}
+
+.carousel-thumbnail {
+  border: 2px solid transparent;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 4px;
+  overflow: hidden;
+  transition:
+    border-color 0.3s ease,
+    opacity 0.3s ease;
+  opacity: 0.6;
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
+
+.carousel-thumbnail:hover {
+  opacity: 0.8;
+}
+
+.carousel-thumbnail.active {
+  border-color: var(--primary-color);
+  opacity: 1;
+}
+
+.carousel-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 /* Start cart list card styles */
 .cart-card {
   display: grid;
@@ -519,7 +624,6 @@ footer {
   border-color: #888;
 }
 
-
 @media screen and (min-width: 768px) {
   .checkout {
     display: grid;
@@ -534,5 +638,3 @@ footer {
     top: 1rem;
   }
 }
-
-
